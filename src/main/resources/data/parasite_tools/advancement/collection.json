@@ -1,0 +1,60 @@
+{
+  "parent": "parasite_tools:first_choice",
+  "display": {
+    "icon": {
+      "id": "parasite_tools:icon_collection"
+    },
+    "title": {
+      "translate": "advancements.parasite_tools.collection.title"
+    },
+    "description": {
+      "translate": "advancements.parasite_tools.collection.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sword_shadow": {
+      "trigger": "minecraft:impossible"
+    },
+    "sword_inferno": {
+      "trigger": "minecraft:impossible"
+    },
+    "sword_blood": {
+      "trigger": "minecraft:impossible"
+    },
+    "pickaxe_depth": {
+      "trigger": "minecraft:impossible"
+    },
+    "pickaxe_nether": {
+      "trigger": "minecraft:impossible"
+    },
+    "pickaxe_fortune": {
+      "trigger": "minecraft:impossible"
+    },
+    "axe_grove": {
+      "trigger": "minecraft:impossible"
+    },
+    "axe_inferno": {
+      "trigger": "minecraft:impossible"
+    },
+    "axe_blood": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sword_shadow",
+      "sword_inferno",
+      "sword_blood",
+      "pickaxe_depth",
+      "pickaxe_nether",
+      "pickaxe_fortune",
+      "axe_grove",
+      "axe_inferno",
+      "axe_blood"
+    ]
+  ]
+}
