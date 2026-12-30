@@ -1,0 +1,28 @@
+{
+  "parent": "parasite_tools:graft",
+  "display": {
+    "icon": {
+      "id": "parasite_tools:icon_jaw"
+    },
+    "title": {
+      "translate": "advancements.parasite_tools.jaw.title"
+    },
+    "description": {
+      "translate": "advancements.parasite_tools.jaw.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ]
+}

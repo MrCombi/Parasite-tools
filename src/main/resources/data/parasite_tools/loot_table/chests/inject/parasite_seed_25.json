@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "parasite_tools:config_chance",
+        "key": "ancient_city"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "parasite_tools:parasite_seed"
+        }
+      ]
+    }
+  ]
+}

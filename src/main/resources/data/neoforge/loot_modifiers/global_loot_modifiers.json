@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "entries": [
+    "parasite_tools:parasite_seed_ancient_city",
+    "parasite_tools:parasite_seed_dungeon",
+    "parasite_tools:parasite_seed_nether_fortress",
+    "parasite_tools:parasite_seed_trial_chambers",
+    "parasite_tools:parasite_seed_mineshaft",
+    "parasite_tools:parasite_seed_bastion"
+  ]
+}

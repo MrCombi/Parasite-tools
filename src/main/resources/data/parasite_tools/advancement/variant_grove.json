@@ -1,0 +1,28 @@
+{
+  "parent": "parasite_tools:first_choice",
+  "display": {
+    "icon": {
+      "id": "parasite_tools:icon_variant_grove"
+    },
+    "title": {
+      "translate": "advancements.parasite_tools.variant_grove.title"
+    },
+    "description": {
+      "translate": "advancements.parasite_tools.variant_grove.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ]
+}

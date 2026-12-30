@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[12,)"
+license = "MIT"
+[[mods]]
+modId = "parasite_tools"
+version = "1.0.5"
+logoFile = "logo.png"
+displayName = "Parasite Tools"
+description = "Living tools that evolve from how you use them: graft a Parasite Seed onto your own sword, pickaxe or axe at the smithing table, grow a variant with real bonuses and real drawbacks. Eye, veins and glow - no tentacles."
+authors = "MrCombi"
+[[dependencies.parasite_tools]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.119,26.4)"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies.parasite_tools]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"

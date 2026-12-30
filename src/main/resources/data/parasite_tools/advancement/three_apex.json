@@ -1,0 +1,36 @@
+{
+  "parent": "parasite_tools:apex",
+  "display": {
+    "icon": {
+      "id": "parasite_tools:icon_three_apex"
+    },
+    "title": {
+      "translate": "advancements.parasite_tools.three_apex.title"
+    },
+    "description": {
+      "translate": "advancements.parasite_tools.three_apex.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:impossible"
+    },
+    "pickaxe": {
+      "trigger": "minecraft:impossible"
+    },
+    "axe": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sword",
+      "pickaxe",
+      "axe"
+    ]
+  ]
+}

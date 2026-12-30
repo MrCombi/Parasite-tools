@@ -1,0 +1,36 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+group = 'com.mrcombi.parasitetools'
+version = "${mod_version}+neoforge-${minecraft_version}"
+base { archivesName = 'ParasiteTools-neoforge' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+neoForge {
+    version = neo_version
+    runs {
+        client { client() }
+        server { server() }
+    }
+    mods {
+        parasite_tools { sourceSet sourceSets.main }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+repositories {
+    maven { url = 'https://api.modrinth.com/maven' }
+    mavenCentral()
+}
+dependencies {
+    // Optional JEI compat (31.25.0.136 for NeoForge 26.3): compile only,
+    // the mod runs without JEI; the plugin class is loaded by JEI itself.
+    // Optional Jade/WTHIT tooltip plugins (26.3 NeoForge): compile only.
+    // Optional GuideME compat (26.3.7-alpha for NeoForge 26.3): the guide is
+    // data-driven and the book reaches the API by reflection, so the mod
+    // runs without GuideME. API is compile-only; runtimeOnly is for dev runs.
+}
