@@ -1,0 +1,28 @@
+{
+  "parent": "parasite_tools:awakened",
+  "display": {
+    "icon": {
+      "id": "parasite_tools:icon_apex"
+    },
+    "title": {
+      "translate": "advancements.parasite_tools.apex.title"
+    },
+    "description": {
+      "translate": "advancements.parasite_tools.apex.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ]
+}
